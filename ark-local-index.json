@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-17T15:44:43.116613+00:00",
+  "checked_at_utc": "2026-12-17T20:29:27.884635+00:00",
   "tables": {
     "ark-local-results.csv": {
       "gid": 8101,
       "columns": 46,
-      "records": 2834
+      "records": 2860
     },
     "ark-local-training.csv": {
       "gid": 8102,
@@ -15,7 +15,7 @@
     "ark-local-market.csv": {
       "gid": 8103,
       "columns": 17,
-      "records": 3092
+      "records": 3118
     },
     "ark-local-stable-jockey.csv": {
       "gid": 8104,
